@@ -58,11 +58,17 @@ Curated and bulk-imported **`taught_questions.csv`** (**220 unique maritime doma
 
 ## 4. Verification Screenshots
 
+
 | Screenshot | Description |
 | :--- | :--- |
-| ![Docker Startup](screenshots/01_docker_up.jpg.png) | **`01_docker_up.jpg.png`** — `docker compose up` running in `OFF` mode with `200 OK` `/api/ready` health checks |
-| ![System Check](screenshots/02_system_check_off.jpg.png) | **`02_system_check_off.jpg.png`** — Admin → System check verifying `AI_MODE=OFF`, LLM/NLLB disabled, and 0 critical errors |
-| ![Teach Copilot 220](screenshots/03_teach_copilot_200.jpg.png) | **`03_teach_copilot_200.jpg.png`** — Admin → Teach Copilot showing `200 / 200` taught questions and `25/25` test pass rate |
-| ![Live Copilot Q&A](screenshots/04_copilot_qa_off.jpg.png) | **`04_copilot_qa_off.jpg.png`** — AI Copilot answering both a taught definition (`0.0s`) and a live SQL congestion query with chart |
-| ![Insights Before](screenshots/05a_copilot_insights_before.jpg.png) | **`05a_copilot_insights_before.jpg.png`** — Copilot Insights baseline before tuning (`93%` answered, `7%` unanswered) |
-| ![Insights After](screenshots/05b_copilot_insights_after.jpg.png) | **`05b_copilot_insights_after.jpg.png`** — Copilot Insights after tuning (`90%` cumulative answered, `10%` unanswered) |
+| ![Docker Healthy](screenshots/01_docker_healthy.jpg) | **Docker deployment** — image built and container running with healthy status. |
+| ![Login Page](screenshots/02_login_page.jpg) | **Application login** — FreightQuote AI sign-in page. |
+| ![System Check](screenshots/systemcheck.jpeg) | **System Check** — existing screenshot retained unchanged. |
+| ![Teach Copilot Before](screenshots/04_teach_copilot_before.jpg) | **Teach Copilot before** — 77 / 50 questions shown. |
+| ![Teach Copilot After](screenshots/05_teach_copilot_after.jpg) | **Teach Copilot after** — 200 / 200 questions shown. |
+| ![Unknown Question Before](screenshots/06_copilot_unknown_before.jpg) | **Copilot before tuning** — unsupported questions receive an unknown / not-found response. |
+| ![Unknown Question After](screenshots/07_copilot_unknown_after.jpg) | **Copilot after tuning** — demonstrates grounded answer behavior and source evidence. |
+| ![SQL Query Answer](screenshots/08_sql_query_answer.jpg) | **Live SQL answer** — port congestion results with agent findings and table data. |
+| ![Taught Question Answer](screenshots/09_taught_question_answer.jpg) | **Taught knowledge answer** — Copilot answers a maritime question with its taught-answer source. |
+| ![Copilot Insights Before](screenshots/10_copilot_insights_before.jpg) | **Copilot Insights baseline before tuning** — 15 questions, 93% answered (14/15), 7% unanswered (1 question). |
+| ![Copilot Insights After](screenshots/11_copilot_insights_after.jpg) | **Copilot Insights after tuning** — 50 questions, 90% answered (45/50), 10% unanswered (5 questions). |
