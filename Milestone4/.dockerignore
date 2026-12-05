@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+*.db
+*.db-wal
+*.db-shm
+*.ipynb
+__pycache__/
+*.pyc
+screenshots/
+presentation/
+kb/
+README.md
+docker-compose*.yml
